@@ -1,0 +1,2 @@
+@props(['disabled' => false , 'maxlength' => $maxlength])
+<input {{ $disabled ? 'disabled' : '' }} {!! $attributes->merge(['class' => 'form-control']) !!} onkeypress="return number_check(this,event);" maxlength="{{ $maxlength ? $maxlength : '' }} ">

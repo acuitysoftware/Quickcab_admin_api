@@ -1,0 +1,99 @@
+name: 'Cms Management'
+description: |-
+
+  APIs for managing  Cms
+endpoints:
+  -
+    httpMethods:
+      - POST
+    uri: api/driver/term-policy
+    metadata:
+      groupName: 'Cms Management'
+      groupDescription: |-
+
+        APIs for managing  Cms
+      subgroup: ''
+      subgroupDescription: ''
+      title: ''
+      description: ''
+      authenticated: false
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        status: 200
+        content: |-
+          {
+          "status": true,
+          "message": "Driver Terms Policy",
+          "data": {
+          "id": 3,
+          "slug": "terms-and-policy",
+          "description": "<p>kjhkdfdf</p>\n"
+          }
+          }
+        headers: []
+        description: ''
+        custom: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - POST
+    uri: api/user/term-policy
+    metadata:
+      groupName: 'Cms Management'
+      groupDescription: |-
+
+        APIs for managing  Cms
+      subgroup: ''
+      subgroupDescription: ''
+      title: ''
+      description: ''
+      authenticated: false
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        status: 200
+        content: |-
+          {
+          "status": true,
+          "message": "User Terms Policy",
+          "data": {
+          "id": 3,
+          "slug": "terms-and-policy",
+          "description_2": "<p>drgdg</p>\n"
+          }
+          }
+        headers: []
+        description: ''
+        custom: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+    custom: []

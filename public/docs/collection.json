@@ -1,0 +1,2880 @@
+{
+    "variable": [
+        {
+            "id": "baseUrl",
+            "key": "baseUrl",
+            "type": "string",
+            "name": "string",
+            "value": "https:\/\/quickcab.acuitysoftware.co.in"
+        }
+    ],
+    "info": {
+        "name": "Quick Cab",
+        "_postman_id": "a8632a23-3cef-4a85-9731-2e1044408aba",
+        "description": "Quick Cab",
+        "schema": "https:\/\/schema.getpostman.com\/json\/collection\/v2.1.0\/collection.json"
+    },
+    "item": [
+        {
+            "name": "Cms Management",
+            "description": "\nAPIs for managing  Cms",
+            "item": [
+                {
+                    "name": "POST api\/driver\/term-policy",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/term-policy",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/term-policy"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": null,
+                        "description": "",
+                        "auth": {
+                            "type": "noauth"
+                        }
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Driver Terms Policy\",\n\"data\": {\n\"id\": 3,\n\"slug\": \"terms-and-policy\",\n\"description\": \"<p>kjhkdfdf<\/p>\\n\"\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/user\/term-policy",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/term-policy",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/term-policy"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": null,
+                        "description": "",
+                        "auth": {
+                            "type": "noauth"
+                        }
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"User Terms Policy\",\n\"data\": {\n\"id\": 3,\n\"slug\": \"terms-and-policy\",\n\"description_2\": \"<p>drgdg<\/p>\\n\"\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Driver Auth Management",
+            "description": "\nAPIs for managing basic Driver Auth",
+            "item": [
+                {
+                    "name": "POST api\/driver\/send-email-otp",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/send-email-otp",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/send-email-otp"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"email\":\"user@user.com\"}"
+                        },
+                        "description": "",
+                        "auth": {
+                            "type": "noauth"
+                        }
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"OTP send successfully\",\n\"data\": \"animeshmondal832@gmail.com\"\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/email-otp-verify",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/email-otp-verify",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/email-otp-verify"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"email\":\"user@user.com\",\"otp\":\"123456\"}"
+                        },
+                        "description": "",
+                        "auth": {
+                            "type": "noauth"
+                        }
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Your mail verification successfully\",\n\"data\": \"animeshmondal832@gmail.com\"\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/send-phone-otp",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/send-phone-otp",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/send-phone-otp"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"phone\":\"9876543432\"}"
+                        },
+                        "description": "",
+                        "auth": {
+                            "type": "noauth"
+                        }
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"OTP send successfully\",\n\"data\": \"animeshmondal832@gmail.com\"\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/phone-otp-verify",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/phone-otp-verify",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/phone-otp-verify"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"phone\":\"9876543432\",\"otp\":\"123456\"}"
+                        },
+                        "description": "",
+                        "auth": {
+                            "type": "noauth"
+                        }
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Your mail verification successfully\",\n\"data\": \"animeshmondal832@gmail.com\"\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/register",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/register",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/register"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"name\":\"John Dow\",\"password\":\"123456\",\"email\":\"John@gmail.com\",\"phone\":\"9876543210\"}"
+                        },
+                        "description": "",
+                        "auth": {
+                            "type": "noauth"
+                        }
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Your account is ready to use. You will be redirected to the Home Page in a few seconds.\",\n\"data\": {\n\"id\": 2,\n\"first_name\": \"John\",\n\"last_name\": \"Dow\",\n\"name\": \"John Dow\",\n\"email\": \"animeshmondal832@gmail.com\",\n\"email_verified_at\": null,\n\"phone\": \"9126101003\",\n\"image\": null,\n\"gender\": null,\n\"dob\": null,\n\"otp\": null,\n\"device_token\": null,\n\"is_verified\": 1,\n\"active\": 1,\n\"latitude\": null,\n\"longitude\": null,\n\"joining_date\": \"2024-10-30\",\n\"is_signup_completed\": 1,\n\"created_at\": \"2024-10-30T08:58:40.000000Z\",\n\"updated_at\": \"2024-10-30T09:19:19.000000Z\",\n\"role_name\": \"DRIVER\"\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/check-login-status",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/check-login-status",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/check-login-status"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": null,
+                        "description": "",
+                        "auth": {
+                            "type": "noauth"
+                        }
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Online\",\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/change-login-status",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/change-login-status",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/change-login-status"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"status\":\"architecto\"}"
+                        },
+                        "description": "",
+                        "auth": {
+                            "type": "noauth"
+                        }
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Online\",\n}",
+                            "name": ""
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Driver Car Management",
+            "description": "\nAPIs for managing Car",
+            "item": [
+                {
+                    "name": "POST api\/driver\/all-car-category-list",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/all-car-category-list",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/all-car-category-list"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": null,
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"All Car Type List\",\n\"data\": [\n{\n\"id\": 1,\n\"name\": \"Auto\",\n\"active\": 1,\n\"image_path\": null,\n\"slider_image_path\": null\n}\n]\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/all-car-model-list",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/all-car-model-list",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/all-car-model-list"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"car_category_id\":\"officiis\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Car Model List\",\n\"data\": [\n{\n\"id\": 2,\n\"model_name\": \"New model 2\",\n\"active\": 1,\n\"image_path\": null\n},\n{\n\"id\": 1,\n\"model_name\": \"New model\",\n\"active\": 1,\n\"image_path\": null\n}\n]\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/all-car-color-list",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/all-car-color-list",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/all-car-color-list"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": null,
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Car Color List\",\n\"data\": [\n{\n\"id\": 1,\n\"name\": \"Red\",\n\"active\": 1\n}\n]\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/car-add",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/car-add",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/car-add"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": null,
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Car add successfully\",\n\"data\": {\n\"user_id\": 2,\n\"car_category_id\": \"1\",\n\"car_model_id\": \"1\",\n\"color_id\": \"1\",\n\"registration_no\": \"REG-0000001\",\n\"manufacturing_date\": \"2020-12-12\",\n\"registration_date\": \"2024-01-01\",\n\"fuel_type\": \"1\",\n\"certificate_front_image\": \"car_certificate_images\/1730884150-5336.jpg\",\n\"certificate_back_image\": \"car_certificate_images\/1730884150-3796.jpg\",\n\"date\": \"2024-11-06\",\n\"updated_at\": \"2024-11-06T09:09:10.000000Z\",\n\"created_at\": \"2024-11-06T09:09:10.000000Z\",\n\"id\": 1,\n\"image_path\": null\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/car\/view",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/car\/view",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/car\/view"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": null,
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Car Details\",\n\"data\": {\n\"id\": 1,\n\"user_id\": 2,\n\"car_category_id\": 1,\n\"car_model_id\": 1,\n\"color_id\": 1,\n\"registration_no\": \"REG-0000001\",\n\"registration_date\": \"2024-01-01\",\n\"manufacturing_date\": \"2020-12-12\",\n\"fuel_type\": 1,\n\"certificate_front_image\": \"car_certificate_images\/1730884150-5336.jpg\",\n\"certificate_back_image\": \"car_certificate_images\/1730884150-3796.jpg\",\n\"date\": \"2024-11-06\",\n\"active\": 1,\n\"created_at\": \"2024-11-06T09:09:10.000000Z\",\n\"updated_at\": \"2024-11-06T09:09:10.000000Z\",\n\"certificate_front_image_path\": \"http:\/\/localhost\/quickcab-api\/storage\/app\/public\/car_certificate_images\/1730884150-5336.jpg\",\n\"certificate_back_image_path\": \"http:\/\/localhost\/quickcab-api\/storage\/app\/public\/car_certificate_images\/1730884150-3796.jpg\"\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Driver Profile Management",
+            "description": "\nAPIs for managing Service",
+            "item": [
+                {
+                    "name": "POST api\/driver\/update-profile",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/update-profile",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/update-profile"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "multipart\/form-data"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "formdata",
+                            "formdata": [
+                                {
+                                    "key": "name",
+                                    "value": "John",
+                                    "type": "text",
+                                    "description": ""
+                                },
+                                {
+                                    "key": "gender",
+                                    "value": "doe",
+                                    "type": "text",
+                                    "description": ""
+                                },
+                                {
+                                    "key": "dob",
+                                    "value": "9876543210",
+                                    "type": "text",
+                                    "description": ""
+                                },
+                                {
+                                    "key": "image",
+                                    "src": [],
+                                    "type": "file"
+                                }
+                            ]
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Profile update successfully\",\n\"data\": {\n\"id\": 2,\n\"first_name\": \"John\",\n\"last_name\": \"Dow\",\n\"name\": \"John Dow\",\n\"email\": \"animeshmondal832@gmail.com\",\n\"email_verified_at\": null,\n\"phone\": \"9126101003\",\n\"image\": \"profile_images\/1730283411-2958.jpg\",\n\"gender\": \"Male\",\n\"dob\": \"2000-12-10\",\n\"otp\": null,\n\"device_token\": null,\n\"is_verified\": 1,\n\"active\": 1,\n\"latitude\": null,\n\"longitude\": null,\n\"joining_date\": \"2024-10-30\",\n\"is_signup_completed\": 1,\n\"created_at\": \"2024-10-30T08:58:40.000000Z\",\n\"updated_at\": \"2024-10-30T10:16:51.000000Z\",\n\"role_name\": \"DRIVER\",\n\"image_path\": \"http:\/\/localhost\/quickcab-api\/storage\/app\/public\/profile_images\/1730283411-2958.jpg\"\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/get-driving-licence",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/get-driving-licence",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/get-driving-licence"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": null,
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Licence Details\",\n\"data\": {\n\"id\": 1,\n\"user_id\": 2,\n\"licence_no\": \"DL-1420110012345\",\n\"licence_front_image\": \"licence_images\/1730287528-4604.jpg\",\n\"licence_back_image\": \"licence_images\/1730287528-8937.jpg\",\n\"date\": \"2024-10-30\",\n\"active\": 0,\n\"created_at\": \"2024-10-30T11:25:28.000000Z\",\n\"updated_at\": \"2024-10-30T11:25:28.000000Z\",\n\"licence_front_image_path\": \"http:\/\/localhost\/quickcab-api\/storage\/app\/public\/licence_images\/1730287528-4604.jpg\",\n\"licence_back_image_path\": \"http:\/\/localhost\/quickcab-api\/storage\/app\/public\/licence_images\/1730287528-8937.jpg\"\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/update-driving-licence",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/update-driving-licence",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/update-driving-licence"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "multipart\/form-data"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "formdata",
+                            "formdata": [
+                                {
+                                    "key": "name",
+                                    "value": "John",
+                                    "type": "text",
+                                    "description": ""
+                                },
+                                {
+                                    "key": "licence_front_image",
+                                    "src": [],
+                                    "type": "file"
+                                },
+                                {
+                                    "key": "licence_back_image",
+                                    "src": [],
+                                    "type": "file"
+                                }
+                            ]
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Licence upload successfully\"\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/get-rating",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/get-rating",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/get-rating"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": null,
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Rating Details\",\n\"data\": {\n\"review_count\": 0,\n\"avg_review\": 0\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Driver Trip Management",
+            "description": "\nAPIs for managing Service",
+            "item": [
+                {
+                    "name": "POST api\/accept",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/accept",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/accept"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"booking_id\":\"magnam\"}"
+                        },
+                        "description": "",
+                        "auth": {
+                            "type": "noauth"
+                        }
+                    },
+                    "response": []
+                },
+                {
+                    "name": "POST api\/trip-delete",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/trip-delete",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/trip-delete"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"booking_id\":\"non\"}"
+                        },
+                        "description": "",
+                        "auth": {
+                            "type": "noauth"
+                        }
+                    },
+                    "response": []
+                },
+                {
+                    "name": "POST api\/driver\/update-location",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/update-location",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/update-location"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"latitude\":20.272,\"longitude\":52909.845849,\"status\":\"1\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Location update successfully\"\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/get-new-trips",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/get-new-trips",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/get-new-trips"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"latitude\":781758.5620336,\"longitude\":23.9878}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Location update successfully\",\n\"data\": [\n{\n\"id\": 1,\n\"pickup_location\": \"Bidhannagar station\",\n\"pickup_latitude\": \"23.5178\",\n\"pickup_longitude\": \"87.3460\",\n\"distance\": 9.493529796600342e-5\n}\n]\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/trip-details",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/trip-details",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/trip-details"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"booking_id\":\"dolor\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Booking Details\",\n\"data\": {\n\"id\": 1,\n\"user_id\": 2,\n\"driver_id\": 3,\n\"trip_type\": 1,\n\"driver_name\": \"John User\",\n\"driver_phone\": \"9876545400\",\n\"customer_name\": \"Test User\",\n\"customer_email\": \"animeshmondal832@gmail.com\",\n\"customer_phone\": \"9876545434\",\n\"start_date\": null,\n\"end_date\": null,\n\"date\": \"2025-01-13\",\n\"start_time\": null,\n\"end_time\": null,\n\"pickup_location\": \"Bidhannagar station\",\n\"pickup_latitude\": \"23.5178\",\n\"pickup_longitude\": \"87.3460\",\n\"drop_location\": \"sector 5\",\n\"drop_latitude\": \"22.5735\",\n\"drop_longitude\": \"88.4331\",\n\"car_type\": \"1\",\n\"car_model\": null,\n\"car_image\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\",\n\"base_price\": 20,\n\"rate_per_km\": 10,\n\"round_trip_base_price\": 0,\n\"round_trip_rate_per_km\": 0,\n\"total_amount\": 30,\n\"waiting_time\": null,\n\"waiting_time_charge\": null,\n\"travel_time\": null,\n\"discount\": null,\n\"discount_amount\": null,\n\"commission_percentage\": null,\n\"commission_amount\": null,\n\"distance\": 3000,\n\"total_distance\": null,\n\"trip_time\": null,\n\"otp\": null,\n\"payment_status\": 0,\n\"payment_mode\": null,\n\"status\": 1,\n\"created_at\": \"2025-01-13T06:35:36.000000Z\",\n\"updated_at\": \"2025-01-13T06:35:36.000000Z\",\n\"image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\"\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/trip-accept",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/trip-accept",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/trip-accept"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"booking_id\":\"ipsa\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Booking accepted successfully\",\n\"data\": {\n\"id\": 1,\n\"user_id\": 2,\n\"driver_id\": 3,\n\"trip_type\": 1,\n\"driver_name\": \"John User\",\n\"driver_phone\": \"9876545400\",\n\"customer_name\": \"Test User\",\n\"customer_email\": \"animeshmondal832@gmail.com\",\n\"customer_phone\": \"9876545434\",\n\"start_date\": null,\n\"end_date\": null,\n\"date\": \"2025-01-13\",\n\"start_time\": null,\n\"end_time\": null,\n\"pickup_location\": \"Bidhannagar station\",\n\"pickup_latitude\": \"23.5178\",\n\"pickup_longitude\": \"87.3460\",\n\"drop_location\": \"sector 5\",\n\"drop_latitude\": \"22.5735\",\n\"drop_longitude\": \"88.4331\",\n\"car_type\": \"1\",\n\"car_model\": null,\n\"car_image\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\",\n\"base_price\": 20,\n\"rate_per_km\": 10,\n\"round_trip_base_price\": 0,\n\"round_trip_rate_per_km\": 0,\n\"total_amount\": 30,\n\"waiting_time\": null,\n\"waiting_time_charge\": null,\n\"travel_time\": null,\n\"discount\": null,\n\"discount_amount\": null,\n\"commission_percentage\": null,\n\"commission_amount\": null,\n\"distance\": 3000,\n\"total_distance\": null,\n\"trip_time\": null,\n\"otp\": null,\n\"payment_status\": 0,\n\"payment_mode\": null,\n\"status\": 2,\n\"created_at\": \"2025-01-13T06:35:36.000000Z\",\n\"updated_at\": \"2025-01-13T06:39:36.000000Z\",\n\"image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\"\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/start-trip",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/start-trip",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/start-trip"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"booking_id\":\"dolorem\",\"otp\":\"8894\",\"latitude\":\"est\",\"longitude\":\"cumque\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Booking accepted successfully\",\n\"data\": {\n\"id\": 1,\n\"user_id\": 2,\n\"driver_id\": 3,\n\"trip_type\": 1,\n\"driver_name\": \"John User\",\n\"driver_phone\": \"9876545400\",\n\"customer_name\": \"Test User\",\n\"customer_email\": \"animeshmondal832@gmail.com\",\n\"customer_phone\": \"9876545434\",\n\"start_date\": null,\n\"end_date\": null,\n\"date\": \"2025-01-13\",\n\"start_time\": null,\n\"end_time\": null,\n\"pickup_location\": \"Bidhannagar station\",\n\"pickup_latitude\": \"23.5178\",\n\"pickup_longitude\": \"87.3460\",\n\"drop_location\": \"sector 5\",\n\"drop_latitude\": \"22.5735\",\n\"drop_longitude\": \"88.4331\",\n\"car_type\": \"1\",\n\"car_model\": null,\n\"car_image\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\",\n\"base_price\": 20,\n\"rate_per_km\": 10,\n\"round_trip_base_price\": 0,\n\"round_trip_rate_per_km\": 0,\n\"total_amount\": 30,\n\"waiting_time\": null,\n\"waiting_time_charge\": null,\n\"travel_time\": null,\n\"discount\": null,\n\"discount_amount\": null,\n\"commission_percentage\": null,\n\"commission_amount\": null,\n\"distance\": 3000,\n\"total_distance\": null,\n\"trip_time\": null,\n\"otp\": null,\n\"payment_status\": 0,\n\"payment_mode\": null,\n\"status\": 2,\n\"created_at\": \"2025-01-13T06:35:36.000000Z\",\n\"updated_at\": \"2025-01-13T06:39:36.000000Z\",\n\"image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\"\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/end-trip",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/end-trip",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/end-trip"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"booking_id\":\"aut\",\"distance\":3528925.874667,\"drop_longitude\":\"vel\",\"drop_latitude\":\"laboriosam\",\"distance_in_text\":\"ut\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Trip end\",\n\"data\": {\n\"id\": 2,\n\"user_id\": 2,\n\"driver_id\": 4,\n\"trip_type\": 2,\n\"driver_name\": \"Sumit Saha\",\n\"driver_phone\": \"9876765454\",\n\"customer_name\": \"Test User\",\n\"customer_email\": \"animeshmondal832@gmail.com\",\n\"customer_phone\": \"9876545434\",\n\"start_date\": \"2025-03-04\",\n\"end_date\": \"2025-03-04\",\n\"date\": \"2025-03-04\",\n\"start_time\": \"10:39:25\",\n\"end_time\": \"12:25:17\",\n\"pickup_location\": \"howrah\",\n\"pickup_latitude\": \"22.5958\",\n\"pickup_longitude\": \"88.2636\",\n\"drop_location\": \"Sealdah\",\n\"drop_latitude\": \"22.5678\",\n\"drop_longitude\": \"88.3710\",\n\"round_trip_pickup_location\": \"Sealdah\",\n\"round_trip_pickup_latitude\": \"22.5678\",\n\"round_trip_pickup_longitude\": \"88.3710\",\n\"round_trip_drop_location\": \"Horwah\",\n\"round_trip_drop_latitude\": \"88.2636\",\n\"round_trip_drop_longitude\": \"22.5958\",\n\"car_type\": \"1\",\n\"car_model\": \"model 2\",\n\"car_image\": \"car_model_images\/1736319197-7558.webp\",\n\"base_price\": 20,\n\"rate_per_km\": 10,\n\"round_trip_base_price\": 20,\n\"round_trip_rate_per_km\": 10,\n\"total_amount\": 100,\n\"waiting_time\": 8,\n\"first_trip_end_time\": \"10:44:09\",\n\"round_trip_start_time\": \"10:53:00\",\n\"buffer_time\": null,\n\"chargeable_waiting_time\": 3,\n\"round_trip_distance\": 10000,\n\"waiting_time_charge\": 15,\n\"travel_time\": 4,\n\"round_trip_travel_time\": 1,\n\"discount\": 10,\n\"discount_amount\": 20,\n\"commission_percentage\": 12,\n\"commission_amount\": 21.6,\n\"driver_commission\": 158.4,\n\"distance\": 10000,\n\"total_distance\": \"10 km\",\n\"trip_time\": \"20 min\",\n\"otp\": \"3006\",\n\"payment_status\": 1,\n\"payment_mode\": 2,\n\"status\": 4,\n\"round_trip_status\": 3,\n\"round_trip_total_amount\": 100,\n\"round_trip_total_distance\": \"10 km\",\n\"total\": 200,\n\"created_at\": \"2025-03-04T05:06:47.000000Z\",\n\"updated_at\": \"2025-03-04T06:55:17.000000Z\",\n\"image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-7558.webp\",\n\"current_status\": \"Completed Trip\",\n\"pick_time\": \"10:39 AM\",\n\"driver\": {\n\"id\": 4,\n\"first_name\": \"Sumit\",\n\"last_name\": \"Saha\",\n\"name\": \"Sumit Saha\",\n\"email\": \"sumit@test.com\",\n\"email_verified_at\": null,\n\"phone\": \"9876765454\",\n\"image\": null,\n\"gender\": null,\n\"dob\": null,\n\"otp\": \"84877\",\n\"device_token\": null,\n\"is_verified\": 1,\n\"active\": 1,\n\"is_signup_completed\": 1,\n\"login_status\": 1,\n\"latitude\": null,\n\"longitude\": null,\n\"joining_date\": \"2025-01-16\",\n\"is_deleted\": 0,\n\"created_at\": \"2025-01-16T05:21:44.000000Z\",\n\"updated_at\": \"2025-01-16T05:22:37.000000Z\",\n\"role_name\": \"DRIVER\",\n\"image_path\": \"http:\/\/localhost\/quickcab\/public\/assets\/images\/user-no-img.png\",\n\"car\": {\n\"id\": 2,\n\"user_id\": 4,\n\"car_category_id\": 1,\n\"car_model_id\": 2,\n\"color_id\": 2,\n\"registration_no\": \"983792657\",\n\"registration_date\": \"2022-12-02\",\n\"manufacturing_date\": \"2020-12-02\",\n\"fuel_type\": 1,\n\"certificate_front_image\": \"car_certificate_images\/1736341461-6075.webp\",\n\"certificate_back_image\": \"car_certificate_images\/1736341461-1584.png\",\n\"date\": \"2025-01-16\",\n\"active\": 1,\n\"created_at\": \"2025-01-08T07:34:21.000000Z\",\n\"updated_at\": \"2025-01-10T11:23:50.000000Z\",\n\"certificate_front_image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_certificate_images\/1736341461-6075.webp\",\n\"certificate_back_image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_certificate_images\/1736341461-1584.png\"\n}\n}\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/ignore-trip",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/ignore-trip",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/ignore-trip"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"booking_id\":\"molestiae\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Booking Details\",\n\"data\": {\n\"id\": 1,\n\"user_id\": 2,\n\"driver_id\": 3,\n\"trip_type\": 1,\n\"driver_name\": \"John User\",\n\"driver_phone\": \"9876545400\",\n\"customer_name\": \"Test User\",\n\"customer_email\": \"animeshmondal832@gmail.com\",\n\"customer_phone\": \"9876545434\",\n\"start_date\": null,\n\"end_date\": null,\n\"date\": \"2025-01-13\",\n\"start_time\": null,\n\"end_time\": null,\n\"pickup_location\": \"Bidhannagar station\",\n\"pickup_latitude\": \"23.5178\",\n\"pickup_longitude\": \"87.3460\",\n\"drop_location\": \"sector 5\",\n\"drop_latitude\": \"22.5735\",\n\"drop_longitude\": \"88.4331\",\n\"car_type\": \"1\",\n\"car_model\": null,\n\"car_image\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\",\n\"base_price\": 20,\n\"rate_per_km\": 10,\n\"round_trip_base_price\": 0,\n\"round_trip_rate_per_km\": 0,\n\"total_amount\": 30,\n\"waiting_time\": null,\n\"waiting_time_charge\": null,\n\"travel_time\": null,\n\"discount\": null,\n\"discount_amount\": null,\n\"commission_percentage\": null,\n\"commission_amount\": null,\n\"distance\": 3000,\n\"total_distance\": null,\n\"trip_time\": null,\n\"otp\": null,\n\"payment_status\": 0,\n\"payment_mode\": null,\n\"status\": 1,\n\"created_at\": \"2025-01-13T06:35:36.000000Z\",\n\"updated_at\": \"2025-01-13T06:35:36.000000Z\",\n\"image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\"\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/today-sales",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/today-sales",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/today-sales"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": null,
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Today Sales\",\n\"data\": [\n{\n\"id\": 1,\n\"user_id\": 2,\n\"driver_id\": 3,\n\"trip_type\": 1,\n\"driver_name\": \"John User\",\n\"driver_phone\": \"9876545400\",\n\"customer_name\": \"Test User\",\n\"customer_email\": \"animeshmondal832@gmail.com\",\n\"customer_phone\": \"9876545434\",\n\"pickup_location\": \"Bidhannagar station\",\n\"drop_location\": \"sector 5\",\n\"start_date\": null,\n\"start_time\": null,\n\"date\": \"2025-01-15\",\n\"status\": 4,\n\"distance\": 3000,\n\"total_amount\": 30,\n\"review_count\": 1,\n\"image_path\": null,\n\"current_status\": \"Completed Trip\"\n}\n],\n\"total_fare\": 30,\n\"total_distace\": \"3 KMs\"\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/trip-history",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/trip-history",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/trip-history"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": null,
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Trip History\",\n\"data\": [\n{\n\"id\": 1,\n\"user_id\": 2,\n\"driver_id\": 3,\n\"trip_type\": 1,\n\"driver_name\": \"John User\",\n\"driver_phone\": \"9876545400\",\n\"customer_name\": \"Test User\",\n\"customer_email\": \"animeshmondal832@gmail.com\",\n\"customer_phone\": \"9876545434\",\n\"pickup_location\": \"Bidhannagar station\",\n\"drop_location\": \"sector 5\",\n\"start_date\": null,\n\"start_time\": null,\n\"total_amount\": 30,\n\"date\": \"2025-01-15\",\n\"status\": 4,\n\"review_count\": 1,\n\"image_path\": null,\n\"current_status\": \"Completed Trip\"\n}\n]\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/payment-history",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/payment-history",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/payment-history"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": null,
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Trip History\",\n\"data\": [\n{\n\"id\": 1,\n\"user_id\": 2,\n\"driver_id\": 3,\n\"trip_type\": 1,\n\"driver_name\": \"John User\",\n\"driver_phone\": \"9876545400\",\n\"customer_name\": \"Test User\",\n\"customer_email\": \"animeshmondal832@gmail.com\",\n\"customer_phone\": \"9876545434\",\n\"pickup_location\": \"Bidhannagar station\",\n\"drop_location\": \"sector 5\",\n\"start_date\": null,\n\"start_time\": null,\n\"total_amount\": 30,\n\"date\": \"2025-01-15\",\n\"status\": 4,\n\"review_count\": 1,\n\"image_path\": null,\n\"current_status\": \"Completed Trip\"\n}\n]\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/commission-history",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/commission-history",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/commission-history"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": null,
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Trip History\",\n\"data\": [\n{\n\"id\": 1,\n\"user_id\": 2,\n\"driver_id\": 3,\n\"trip_type\": 1,\n\"driver_name\": \"John User\",\n\"driver_phone\": \"9876545400\",\n\"customer_name\": \"Test User\",\n\"customer_email\": \"animeshmondal832@gmail.com\",\n\"customer_phone\": \"9876545434\",\n\"pickup_location\": \"Bidhannagar station\",\n\"drop_location\": \"sector 5\",\n\"start_date\": null,\n\"start_time\": null,\n\"total_amount\": 30,\n\"date\": \"2025-01-15\",\n\"status\": 4,\n\"review_count\": 1,\n\"image_path\": null,\n\"current_status\": \"Completed Trip\"\n}\n]\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/get-requested-trip",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/get-requested-trip",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/get-requested-trip"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": null,
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Location update successfully\",\n\"data\": [\n{\n\"id\": 1,\n\"pickup_location\": \"Bidhannagar station\",\n\"pickup_latitude\": \"23.5178\",\n\"pickup_longitude\": \"87.3460\",\n\"distance\": 9.493529796600342e-5\n}\n]\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/get-accepted-trip",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/get-accepted-trip",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/get-accepted-trip"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": null,
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Location update successfully\",\n\"data\": [\n{\n\"id\": 1,\n\"pickup_location\": \"Bidhannagar station\",\n\"pickup_latitude\": \"23.5178\",\n\"pickup_longitude\": \"87.3460\",\n\"distance\": 9.493529796600342e-5\n}\n]\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/get-ongoing-trip",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/get-ongoing-trip",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/get-ongoing-trip"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": null,
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Location update successfully\",\n\"data\": [\n{\n\"id\": 1,\n\"pickup_location\": \"Bidhannagar station\",\n\"pickup_latitude\": \"23.5178\",\n\"pickup_longitude\": \"87.3460\",\n\"distance\": 9.493529796600342e-5\n}\n]\n\"driver_location\":[\n]\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/get-on-trip",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/get-on-trip",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/get-on-trip"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": null,
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Location update successfully\",\n\"data\": [\n{\n\"id\": 1,\n\"pickup_location\": \"Bidhannagar station\",\n\"pickup_latitude\": \"23.5178\",\n\"pickup_longitude\": \"87.3460\",\n\"distance\": 9.493529796600342e-5\n}\n]\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/booking-summary",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/booking-summary",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/booking-summary"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"booking_id\":\"aut\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Booking Summary\",\n\"data\": {\n\"id\": 1,\n\"user_id\": 2,\n\"driver_id\": 3,\n\"trip_type\": 1,\n\"driver_name\": \"John User\",\n\"driver_phone\": \"9876545400\",\n\"customer_name\": \"Test User\",\n\"customer_email\": \"animeshmondal832@gmail.com\",\n\"customer_phone\": \"9876545434\",\n\"start_date\": null,\n\"end_date\": null,\n\"date\": \"2025-01-13\",\n\"start_time\": null,\n\"end_time\": null,\n\"pickup_location\": \"Bidhannagar station\",\n\"pickup_latitude\": \"23.5178\",\n\"pickup_longitude\": \"87.3460\",\n\"drop_location\": \"sector 5\",\n\"drop_latitude\": \"22.5735\",\n\"drop_longitude\": \"88.4331\",\n\"car_type\": \"1\",\n\"car_model\": null,\n\"car_image\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\",\n\"base_price\": 20,\n\"rate_per_km\": 10,\n\"round_trip_base_price\": 0,\n\"round_trip_rate_per_km\": 0,\n\"total_amount\": 30,\n\"waiting_time\": null,\n\"waiting_time_charge\": null,\n\"travel_time\": null,\n\"discount\": null,\n\"discount_amount\": null,\n\"commission_percentage\": null,\n\"commission_amount\": null,\n\"distance\": 3000,\n\"total_distance\": null,\n\"trip_time\": null,\n\"otp\": null,\n\"payment_status\": 0,\n\"payment_mode\": null,\n\"status\": 1,\n\"created_at\": \"2025-01-13T06:35:36.000000Z\",\n\"updated_at\": \"2025-01-13T06:35:36.000000Z\",\n\"image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\"\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/trip-cancel",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/trip-cancel",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/trip-cancel"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"booking_id\":\"vel\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Booking Details\",\n\"data\": {\n\"id\": 1,\n\"user_id\": 2,\n\"driver_id\": 3,\n\"trip_type\": 1,\n\"driver_name\": \"John User\",\n\"driver_phone\": \"9876545400\",\n\"customer_name\": \"Test User\",\n\"customer_email\": \"animeshmondal832@gmail.com\",\n\"customer_phone\": \"9876545434\",\n\"start_date\": null,\n\"end_date\": null,\n\"date\": \"2025-01-13\",\n\"start_time\": null,\n\"end_time\": null,\n\"pickup_location\": \"Bidhannagar station\",\n\"pickup_latitude\": \"23.5178\",\n\"pickup_longitude\": \"87.3460\",\n\"drop_location\": \"sector 5\",\n\"drop_latitude\": \"22.5735\",\n\"drop_longitude\": \"88.4331\",\n\"car_type\": \"1\",\n\"car_model\": null,\n\"car_image\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\",\n\"base_price\": 20,\n\"rate_per_km\": 10,\n\"round_trip_base_price\": 0,\n\"round_trip_rate_per_km\": 0,\n\"total_amount\": 30,\n\"waiting_time\": null,\n\"waiting_time_charge\": null,\n\"travel_time\": null,\n\"discount\": null,\n\"discount_amount\": null,\n\"commission_percentage\": null,\n\"commission_amount\": null,\n\"distance\": 3000,\n\"total_distance\": null,\n\"trip_time\": null,\n\"otp\": null,\n\"payment_status\": 0,\n\"payment_mode\": null,\n\"status\": 1,\n\"created_at\": \"2025-01-13T06:35:36.000000Z\",\n\"updated_at\": \"2025-01-13T06:35:36.000000Z\",\n\"image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\"\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/first-round-trip-complete",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/first-round-trip-complete",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/first-round-trip-complete"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"booking_id\":\"reiciendis\",\"distance\":\"maiores\",\"drop_latitude\":\"minima\",\"drop_longitude\":\"esse\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"First Trip Complete\",\n\"data\": {\n\"id\": 2,\n\"user_id\": 2,\n\"driver_id\": 4,\n\"trip_type\": 2,\n\"driver_name\": \"Sumit Saha\",\n\"driver_phone\": \"9876765454\",\n\"customer_name\": \"Test User\",\n\"customer_email\": \"animeshmondal832@gmail.com\",\n\"customer_phone\": \"9876545434\",\n\"start_date\": \"2025-03-04\",\n\"end_date\": null,\n\"date\": \"2025-03-04\",\n\"start_time\": \"10:39:25\",\n\"end_time\": null,\n\"pickup_location\": \"howrah\",\n\"pickup_latitude\": \"22.5958\",\n\"pickup_longitude\": \"88.2636\",\n\"drop_location\": \"Sealdah\",\n\"drop_latitude\": \"22.5678\",\n\"drop_longitude\": \"88.3710\",\n\"round_trip_pickup_location\": \"Sealdah\",\n\"round_trip_pickup_latitude\": \"22.5678\",\n\"round_trip_pickup_longitude\": \"88.3710\",\n\"round_trip_drop_location\": \"howrah\",\n\"round_trip_drop_latitude\": \"22.5958\",\n\"round_trip_drop_longitude\": \"88.2636\",\n\"car_type\": \"1\",\n\"car_model\": \"model 2\",\n\"car_image\": \"car_model_images\/1736319197-7558.webp\",\n\"base_price\": 20,\n\"rate_per_km\": 10,\n\"round_trip_base_price\": 20,\n\"round_trip_rate_per_km\": 10,\n\"total_amount\": 100,\n\"waiting_time\": null,\n\"first_trip_end_time\": \"10:44:09\",\n\"round_trip_start_time\": null,\n\"buffer_time\": null,\n\"chargeable_waiting_time\": null,\n\"round_trip_distance\": null,\n\"waiting_time_charge\": null,\n\"travel_time\": 4,\n\"discount\": 0,\n\"discount_amount\": 0,\n\"commission_percentage\": null,\n\"commission_amount\": null,\n\"driver_commission\": null,\n\"distance\": 10000,\n\"total_distance\": \"10 km\",\n\"trip_time\": \"20 min\",\n\"otp\": null,\n\"payment_status\": 0,\n\"payment_mode\": null,\n\"status\": 3,\n\"round_trip_status\": 1,\n\"created_at\": \"2025-03-04T05:06:47.000000Z\",\n\"updated_at\": \"2025-03-04T05:14:09.000000Z\",\n\"image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-7558.webp\",\n\"current_status\": \"On Trip\",\n\"pick_time\": \"10:39 AM\"\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/send-round-trip-start-otp",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/send-round-trip-start-otp",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/send-round-trip-start-otp"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"booking_id\":\"reiciendis\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Booking Details\",\n\"data\": {\n\"id\": 1,\n\"user_id\": 2,\n\"driver_id\": 3,\n\"trip_type\": 1,\n\"driver_name\": \"John User\",\n\"driver_phone\": \"9876545400\",\n\"customer_name\": \"Test User\",\n\"customer_email\": \"animeshmondal832@gmail.com\",\n\"customer_phone\": \"9876545434\",\n\"start_date\": null,\n\"end_date\": null,\n\"date\": \"2025-01-13\",\n\"start_time\": null,\n\"end_time\": null,\n\"pickup_location\": \"Bidhannagar station\",\n\"pickup_latitude\": \"23.5178\",\n\"pickup_longitude\": \"87.3460\",\n\"drop_location\": \"sector 5\",\n\"drop_latitude\": \"22.5735\",\n\"drop_longitude\": \"88.4331\",\n\"car_type\": \"1\",\n\"car_model\": null,\n\"car_image\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\",\n\"base_price\": 20,\n\"rate_per_km\": 10,\n\"round_trip_base_price\": 0,\n\"round_trip_rate_per_km\": 0,\n\"total_amount\": 30,\n\"waiting_time\": null,\n\"waiting_time_charge\": null,\n\"travel_time\": null,\n\"discount\": null,\n\"discount_amount\": null,\n\"commission_percentage\": null,\n\"commission_amount\": null,\n\"distance\": 3000,\n\"total_distance\": null,\n\"trip_time\": null,\n\"otp\": null,\n\"payment_status\": 0,\n\"payment_mode\": null,\n\"status\": 1,\n\"created_at\": \"2025-01-13T06:35:36.000000Z\",\n\"updated_at\": \"2025-01-13T06:35:36.000000Z\",\n\"image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\"\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/start-round-trip",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/start-round-trip",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/start-round-trip"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"booking_id\":\"quibusdam\",\"round_trip_pickup_location\":\"est\",\"round_trip_pickup_latitude\":\"nisi\",\"round_trip_pickup_longitude\":\"facere\",\"round_trip_drop_location\":\"vel\",\"round_trip_drop_latitude\":\"voluptatem\",\"round_trip_drop_longitude\":\"quidem\",\"round_trip_distance\":\"totam\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Booking Details\",\n\"data\": {\n\"id\": 1,\n\"user_id\": 2,\n\"driver_id\": 3,\n\"trip_type\": 1,\n\"driver_name\": \"John User\",\n\"driver_phone\": \"9876545400\",\n\"customer_name\": \"Test User\",\n\"customer_email\": \"animeshmondal832@gmail.com\",\n\"customer_phone\": \"9876545434\",\n\"start_date\": null,\n\"end_date\": null,\n\"date\": \"2025-01-13\",\n\"start_time\": null,\n\"end_time\": null,\n\"pickup_location\": \"Bidhannagar station\",\n\"pickup_latitude\": \"23.5178\",\n\"pickup_longitude\": \"87.3460\",\n\"drop_location\": \"sector 5\",\n\"drop_latitude\": \"22.5735\",\n\"drop_longitude\": \"88.4331\",\n\"car_type\": \"1\",\n\"car_model\": null,\n\"car_image\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\",\n\"base_price\": 20,\n\"rate_per_km\": 10,\n\"round_trip_base_price\": 0,\n\"round_trip_rate_per_km\": 0,\n\"total_amount\": 30,\n\"waiting_time\": null,\n\"waiting_time_charge\": null,\n\"travel_time\": null,\n\"discount\": null,\n\"discount_amount\": null,\n\"commission_percentage\": null,\n\"commission_amount\": null,\n\"distance\": 3000,\n\"total_distance\": null,\n\"trip_time\": null,\n\"otp\": null,\n\"payment_status\": 0,\n\"payment_mode\": null,\n\"status\": 1,\n\"created_at\": \"2025-01-13T06:35:36.000000Z\",\n\"updated_at\": \"2025-01-13T06:35:36.000000Z\",\n\"image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\"\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Login Management",
+            "description": "\nAPIs for managing basic auth functionality",
+            "item": [
+                {
+                    "name": "POST api\/login",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/login",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/login"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"phone\":\"98765654345\",\"password\":\"123456\"}"
+                        },
+                        "description": "",
+                        "auth": {
+                            "type": "noauth"
+                        }
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"token\": \"2|5vtM5OFlgrwG2yYMak2s5N0n0dslWrjGw0DNYMYGcef37da5\",\n\"data\": {\n\"id\": 1,\n\"first_name\": \"Super\",\n\"last_name\": \"Admin\",\n\"name\": \"Super Admin\",\n\"email\": \"admin@gmail.com\",\n\"email_verified_at\": null,\n\"phone\": \"9876545676\",\n\"image\": null,\n\"gender\": null,\n\"dob\": null,\n\"otp\": null,\n\"device_token\": null,\n\"is_verified\": 1,\n\"active\": 1,\n\"latitude\": null,\n\"longitude\": null,\n\"joining_date\": null,\n\"created_at\": \"2024-10-23T05:20:18.000000Z\",\n\"updated_at\": \"2024-10-23T05:20:18.000000Z\",\n\"role_name\": \"SUPER-ADMIN\"\n},\n\"message\": \"Login successfully\"\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/logged-out",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/logged-out",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/logged-out"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": null,
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"logged out succesfully\",\n\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/get-profile",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/get-profile",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/get-profile"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": null,
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Profile update successfully\",\n\"data\": {\n\"id\": 2,\n\"first_name\": \"John\",\n\"last_name\": \"Dow\",\n\"name\": \"John Dow\",\n\"email\": \"animeshmondal832@gmail.com\",\n\"email_verified_at\": null,\n\"phone\": \"9126101003\",\n\"image\": \"profile_images\/1730283411-2958.jpg\",\n\"gender\": \"Male\",\n\"dob\": \"2000-12-10\",\n\"otp\": null,\n\"device_token\": null,\n\"is_verified\": 1,\n\"active\": 1,\n\"latitude\": null,\n\"longitude\": null,\n\"joining_date\": \"2024-10-30\",\n\"is_signup_completed\": 1,\n\"created_at\": \"2024-10-30T08:58:40.000000Z\",\n\"updated_at\": \"2024-10-30T10:16:51.000000Z\",\n\"role_name\": \"DRIVER\",\n\"image_path\": \"http:\/\/localhost\/quickcab-api\/storage\/app\/public\/profile_images\/1730283411-2958.jpg\"\n}\n}",
+                            "name": ""
+                        },
+                        {
+                            "header": [],
+                            "code": 401,
+                            "body": "{\n  \"message\": \"Unauthenticated.\"\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/delete-account",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/delete-account",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/delete-account"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": null,
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Account Deleted successfully\",\n\n}",
+                            "name": ""
+                        },
+                        {
+                            "header": [],
+                            "code": 401,
+                            "body": "{\n  \"message\": \"Unauthenticated.\"\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/driver\/login",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/driver\/login",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/driver\/login"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"phone\":\"98765654345\",\"password\":\"123456\"}"
+                        },
+                        "description": "",
+                        "auth": {
+                            "type": "noauth"
+                        }
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"token\": \"2|5vtM5OFlgrwG2yYMak2s5N0n0dslWrjGw0DNYMYGcef37da5\",\n\"data\": {\n\"id\": 1,\n\"first_name\": \"Super\",\n\"last_name\": \"Admin\",\n\"name\": \"Super Admin\",\n\"email\": \"admin@gmail.com\",\n\"email_verified_at\": null,\n\"phone\": \"9876545676\",\n\"image\": null,\n\"gender\": null,\n\"dob\": null,\n\"otp\": null,\n\"device_token\": null,\n\"is_verified\": 1,\n\"active\": 1,\n\"latitude\": null,\n\"longitude\": null,\n\"joining_date\": null,\n\"created_at\": \"2024-10-23T05:20:18.000000Z\",\n\"updated_at\": \"2024-10-23T05:20:18.000000Z\",\n\"role_name\": \"SUPER-ADMIN\"\n},\n\"message\": \"Login successfully\"\n}",
+                            "name": ""
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Reset Password Management",
+            "description": "\nAPIs for managing reset password",
+            "item": [
+                {
+                    "name": "POST api\/forgot-password",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/forgot-password",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/forgot-password"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"phone\":\"user@user.com\"}"
+                        },
+                        "description": "",
+                        "auth": {
+                            "type": "noauth"
+                        }
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": false,\n\"message\": \"Reset mail send. Please check your phone\"\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/forgot-password-check-otp",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/forgot-password-check-otp",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/forgot-password-check-otp"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"phone\":\"user@user.com\",\"otp\":\"123456\"}"
+                        },
+                        "description": "",
+                        "auth": {
+                            "type": "noauth"
+                        }
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Check successfully\"\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/reset-password",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/reset-password",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/reset-password"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"phone\":\"user@user.com\",\"password\":\"123456\",\"password_confirmation\":\"123456\"}"
+                        },
+                        "description": "",
+                        "auth": {
+                            "type": "noauth"
+                        }
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Password changed successfully\"\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/change-password",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/change-password",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/change-password"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"old_password\":\"123456\",\"password\":\"12345678\",\"password_confirmation\":\"12345678\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Password changed successfully\"\n}",
+                            "name": ""
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "User Auth Management",
+            "description": "\nAPIs for managing basic User Auth",
+            "item": [
+                {
+                    "name": "POST api\/user\/send-email-otp",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/send-email-otp",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/send-email-otp"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"email\":\"user@user.com\"}"
+                        },
+                        "description": "",
+                        "auth": {
+                            "type": "noauth"
+                        }
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"OTP send successfully\",\n\"data\": \"animeshmondal832@gmail.com\"\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/user\/email-otp-verify",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/email-otp-verify",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/email-otp-verify"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"email\":\"user@user.com\",\"otp\":\"123456\"}"
+                        },
+                        "description": "",
+                        "auth": {
+                            "type": "noauth"
+                        }
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Your mail verification successfully\",\n\"data\": \"animeshmondal832@gmail.com\"\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/user\/send-phone-otp",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/send-phone-otp",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/send-phone-otp"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"phone\":\"9876543432\"}"
+                        },
+                        "description": "",
+                        "auth": {
+                            "type": "noauth"
+                        }
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"OTP send successfully\",\n\"data\": \"animeshmondal832@gmail.com\"\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/user\/phone-otp-verify",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/phone-otp-verify",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/phone-otp-verify"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"phone\":\"9876543432\",\"otp\":\"123456\"}"
+                        },
+                        "description": "",
+                        "auth": {
+                            "type": "noauth"
+                        }
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Your mail verification successfully\",\n\"data\": \"animeshmondal832@gmail.com\"\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/user\/register",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/register",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/register"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "multipart\/form-data"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "formdata",
+                            "formdata": [
+                                {
+                                    "key": "name",
+                                    "value": "John Dow",
+                                    "type": "text",
+                                    "description": ""
+                                },
+                                {
+                                    "key": "password",
+                                    "value": "123456",
+                                    "type": "text",
+                                    "description": ""
+                                },
+                                {
+                                    "key": "email",
+                                    "value": "John@gmail.com",
+                                    "type": "text",
+                                    "description": ""
+                                },
+                                {
+                                    "key": "phone",
+                                    "value": "9876543210",
+                                    "type": "text",
+                                    "description": ""
+                                },
+                                {
+                                    "key": "image",
+                                    "src": [],
+                                    "type": "file"
+                                }
+                            ]
+                        },
+                        "description": "",
+                        "auth": {
+                            "type": "noauth"
+                        }
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Your account is ready to use. You will be redirected to the Home Page in a few seconds.\",\n\"data\": {\n\"id\": 2,\n\"first_name\": \"John\",\n\"last_name\": \"Dow\",\n\"name\": \"John Dow\",\n\"email\": \"animeshmondal832@gmail.com\",\n\"email_verified_at\": null,\n\"phone\": \"9126101003\",\n\"image\": null,\n\"gender\": null,\n\"dob\": null,\n\"otp\": null,\n\"device_token\": null,\n\"is_verified\": 1,\n\"active\": 1,\n\"latitude\": null,\n\"longitude\": null,\n\"joining_date\": \"2024-10-30\",\n\"is_signup_completed\": 1,\n\"created_at\": \"2024-10-30T08:58:40.000000Z\",\n\"updated_at\": \"2024-10-30T09:19:19.000000Z\",\n\"role_name\": \"DRIVER\"\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "User Profile Management",
+            "description": "\nAPIs for managing User",
+            "item": [
+                {
+                    "name": "POST api\/user\/update-profile",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/update-profile",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/update-profile"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "multipart\/form-data"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "formdata",
+                            "formdata": [
+                                {
+                                    "key": "name",
+                                    "value": "John",
+                                    "type": "text",
+                                    "description": ""
+                                },
+                                {
+                                    "key": "image",
+                                    "src": [],
+                                    "type": "file"
+                                }
+                            ]
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Profile update successfully\",\n\"data\": {\n\"id\": 2,\n\"first_name\": \"John\",\n\"last_name\": \"Dow\",\n\"name\": \"John Dow\",\n\"email\": \"animeshmondal832@gmail.com\",\n\"email_verified_at\": null,\n\"phone\": \"9126101003\",\n\"image\": \"profile_images\/1730283411-2958.jpg\",\n\"gender\": \"Male\",\n\"dob\": \"2000-12-10\",\n\"otp\": null,\n\"device_token\": null,\n\"is_verified\": 1,\n\"active\": 1,\n\"latitude\": null,\n\"longitude\": null,\n\"joining_date\": \"2024-10-30\",\n\"is_signup_completed\": 1,\n\"created_at\": \"2024-10-30T08:58:40.000000Z\",\n\"updated_at\": \"2024-10-30T10:16:51.000000Z\",\n\"role_name\": \"DRIVER\",\n\"image_path\": \"http:\/\/localhost\/quickcab-api\/storage\/app\/public\/profile_images\/1730283411-2958.jpg\"\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "User Trip Management",
+            "description": "\nAPIs for managing Service",
+            "item": [
+                {
+                    "name": "POST api\/user\/trip-location-set",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/trip-location-set",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/trip-location-set"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"pickup_location\":\"labore\",\"pickup_latitude\":534.6039,\"pickup_longitude\":1216.8,\"drop_location\":\"ut\",\"drop_latitude\":2.8068,\"drop_longitude\":3648.061807,\"distance\":26.2446,\"distance_in_text\":\"repellendus\",\"trip_time\":\"quisquam\",\"trip_type\":\"2\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Location update successfully\"\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/user\/get-transport-type",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/get-transport-type",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/get-transport-type"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": null,
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"All Car Type List\",\n\"data\": [\n{\n\"id\": 1,\n\"name\": \"Auto\",\n\"active\": 1,\n\"image_path\": null,\n\"slider_image_path\": null\n}\n]\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/user\/get-car-models",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/get-car-models",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/get-car-models"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"car_category_id\":\"repellat\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Car List\",\n\"data\": [\n{\n\"id\": 1,\n\"driver_id\": 3,\n\"model_name\": \"model 1\",\n\"image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\",\n\"distance\": 3000,\n\"total_price\": 30\n}\n]\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/user\/get-cars",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/get-cars",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/get-cars"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"car_category_id\":\"voluptatem\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Car List\",\n\"data\": [\n{\n\"id\": 1,\n\"driver_id\": 3,\n\"model_name\": \"model 1\",\n\"image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\",\n\"distance\": 3000,\n\"total_price\": 30\n}\n]\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/user\/get-models",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/get-models",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/get-models"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": null,
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Car Model List\",\n\"data\": [\n{\n\"id\": 1,\n\"description\": \"Auto\",\n\"image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_category_images\/1736252900-7821.png\",\n\"slider_image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_category_images\/1736252900-2082.png\",\n\"models\": [\n{\n\"id\": 2,\n\"car_category_id\": 1,\n\"model_name\": \"model 2\",\n\"description\": \"test2\",\n\"image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-7558.webp\",\n\"time_taken\": \"3 hours 10 mins away\",\n\"arrival_time\": \"2026-02-13 18:08:29\",\n\"total_price\": 20,\n\"avg_review\": 0\n}\n]\n},\n{\n\"id\": 2,\n\"description\": \"Taxi\",\n\"image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_category_images\/1741162159-4436.jpg\",\n\"slider_image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_category_images\/1741162159-6386.webp\",\n\"models\": []\n}\n]\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/user\/get-car-driver-list",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/get-car-driver-list",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/get-car-driver-list"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"car_category_id\":\"commodi\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Car Driver List\",\n\"data\": [\n{\n\"id\": 4,\n\"car_id\": 2,\n\"driver_name\": \"Sumit Saha\",\n\"driver_phone\": \"9126101003\",\n\"car_category_id\": 1,\n\"model_name\": \"model 2\",\n\"description\": \"test2\",\n\"image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-7558.webp\",\n\"time_taken\": \"3 hours 9 mins away\",\n\"arrival_time\": \"2026-02-13 19:58:30\",\n\"total_price\": 20,\n\"avg_review\": 0\n}\n]\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/user\/trip-start",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/trip-start",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/trip-start"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"car_model_id\":\"exercitationem\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Trip request send successfully\",\n\"data\": {\n\"user_id\": 2,\n\"trip_type\": 1,\n\"driver_id\": 3,\n\"driver_name\": \"John User\",\n\"driver_phone\": \"9876545400\",\n\"customer_name\": \"Test User\",\n\"customer_email\": \"animeshmondal832@gmail.com\",\n\"customer_phone\": \"9876545434\",\n\"date\": \"2025-01-13\",\n\"pickup_location\": \"Bidhannagar station\",\n\"pickup_latitude\": \"23.5178\",\n\"pickup_longitude\": \"87.3460\",\n\"drop_location\": \"sector 5\",\n\"drop_latitude\": \"22.5735\",\n\"drop_longitude\": \"88.4331\",\n\"car_type\": 1,\n\"car_model\": null,\n\"car_image\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\",\n\"base_price\": 20,\n\"rate_per_km\": 10,\n\"round_trip_base_price\": 0,\n\"round_trip_rate_per_km\": 0,\n\"total_amount\": 30,\n\"distance\": 3000,\n\"total_distance\": null,\n\"updated_at\": \"2025-01-13T06:35:36.000000Z\",\n\"created_at\": \"2025-01-13T06:35:36.000000Z\",\n\"id\": 1,\n\"image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\"\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/user\/user-trip-start",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/user-trip-start",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/user-trip-start"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"car_id\":\"eum\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Trip request send successfully\",\n\"data\": {\n\"user_id\": 2,\n\"trip_type\": 1,\n\"driver_id\": 3,\n\"driver_name\": \"John User\",\n\"driver_phone\": \"9876545400\",\n\"customer_name\": \"Test User\",\n\"customer_email\": \"animeshmondal832@gmail.com\",\n\"customer_phone\": \"9876545434\",\n\"date\": \"2025-01-13\",\n\"pickup_location\": \"Bidhannagar station\",\n\"pickup_latitude\": \"23.5178\",\n\"pickup_longitude\": \"87.3460\",\n\"drop_location\": \"sector 5\",\n\"drop_latitude\": \"22.5735\",\n\"drop_longitude\": \"88.4331\",\n\"car_type\": 1,\n\"car_model\": null,\n\"car_image\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\",\n\"base_price\": 20,\n\"rate_per_km\": 10,\n\"round_trip_base_price\": 0,\n\"round_trip_rate_per_km\": 0,\n\"total_amount\": 30,\n\"distance\": 3000,\n\"total_distance\": null,\n\"updated_at\": \"2025-01-13T06:35:36.000000Z\",\n\"created_at\": \"2025-01-13T06:35:36.000000Z\",\n\"id\": 1,\n\"image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\"\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/user\/trip-retry",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/trip-retry",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/trip-retry"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"booking_id\":\"quisquam\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Trip request send successfully\",\n\"data\": {\n\"user_id\": 2,\n\"trip_type\": 1,\n\"driver_id\": 3,\n\"driver_name\": \"John User\",\n\"driver_phone\": \"9876545400\",\n\"customer_name\": \"Test User\",\n\"customer_email\": \"animeshmondal832@gmail.com\",\n\"customer_phone\": \"9876545434\",\n\"date\": \"2025-01-13\",\n\"pickup_location\": \"Bidhannagar station\",\n\"pickup_latitude\": \"23.5178\",\n\"pickup_longitude\": \"87.3460\",\n\"drop_location\": \"sector 5\",\n\"drop_latitude\": \"22.5735\",\n\"drop_longitude\": \"88.4331\",\n\"car_type\": 1,\n\"car_model\": null,\n\"car_image\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\",\n\"base_price\": 20,\n\"rate_per_km\": 10,\n\"round_trip_base_price\": 0,\n\"round_trip_rate_per_km\": 0,\n\"total_amount\": 30,\n\"distance\": 3000,\n\"total_distance\": null,\n\"updated_at\": \"2025-01-13T06:35:36.000000Z\",\n\"created_at\": \"2025-01-13T06:35:36.000000Z\",\n\"id\": 1,\n\"image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\"\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/user\/trip-details",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/trip-details",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/trip-details"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"booking_id\":\"qui\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Booking Details\",\n\"data\": {\n\"id\": 1,\n\"user_id\": 2,\n\"driver_id\": 3,\n\"trip_type\": 1,\n\"driver_name\": \"John User\",\n\"driver_phone\": \"9876545400\",\n\"customer_name\": \"Test User\",\n\"customer_email\": \"animeshmondal832@gmail.com\",\n\"customer_phone\": \"9876545434\",\n\"start_date\": null,\n\"end_date\": null,\n\"date\": \"2025-01-13\",\n\"start_time\": null,\n\"end_time\": null,\n\"pickup_location\": \"Bidhannagar station\",\n\"pickup_latitude\": \"23.5178\",\n\"pickup_longitude\": \"87.3460\",\n\"drop_location\": \"sector 5\",\n\"drop_latitude\": \"22.5735\",\n\"drop_longitude\": \"88.4331\",\n\"car_type\": \"1\",\n\"car_model\": null,\n\"car_image\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\",\n\"base_price\": 20,\n\"rate_per_km\": 10,\n\"round_trip_base_price\": 0,\n\"round_trip_rate_per_km\": 0,\n\"total_amount\": 30,\n\"waiting_time\": null,\n\"waiting_time_charge\": null,\n\"travel_time\": null,\n\"discount\": null,\n\"discount_amount\": null,\n\"commission_percentage\": null,\n\"commission_amount\": null,\n\"distance\": 3000,\n\"total_distance\": null,\n\"trip_time\": null,\n\"otp\": null,\n\"payment_status\": 0,\n\"payment_mode\": null,\n\"status\": 1,\n\"created_at\": \"2025-01-13T06:35:36.000000Z\",\n\"updated_at\": \"2025-01-13T06:35:36.000000Z\",\n\"image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\"\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/user\/ride-details",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/ride-details",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/ride-details"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"booking_id\":\"reprehenderit\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Booking Details\",\n\"data\": {\n\"id\": 1,\n\"user_id\": 2,\n\"driver_id\": 3,\n\"trip_type\": 1,\n\"driver_name\": \"John User\",\n\"driver_phone\": \"9876545400\",\n\"customer_name\": \"Test User\",\n\"customer_email\": \"animeshmondal832@gmail.com\",\n\"customer_phone\": \"9876545434\",\n\"start_date\": null,\n\"end_date\": null,\n\"date\": \"2025-01-13\",\n\"start_time\": null,\n\"end_time\": null,\n\"pickup_location\": \"Bidhannagar station\",\n\"pickup_latitude\": \"23.5178\",\n\"pickup_longitude\": \"87.3460\",\n\"drop_location\": \"sector 5\",\n\"drop_latitude\": \"22.5735\",\n\"drop_longitude\": \"88.4331\",\n\"car_type\": \"1\",\n\"car_model\": null,\n\"car_image\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\",\n\"base_price\": 20,\n\"rate_per_km\": 10,\n\"round_trip_base_price\": 0,\n\"round_trip_rate_per_km\": 0,\n\"total_amount\": 30,\n\"waiting_time\": null,\n\"waiting_time_charge\": null,\n\"travel_time\": null,\n\"discount\": null,\n\"discount_amount\": null,\n\"commission_percentage\": null,\n\"commission_amount\": null,\n\"distance\": 3000,\n\"total_distance\": null,\n\"trip_time\": null,\n\"otp\": null,\n\"payment_status\": 0,\n\"payment_mode\": null,\n\"status\": 1,\n\"created_at\": \"2025-01-13T06:35:36.000000Z\",\n\"updated_at\": \"2025-01-13T06:35:36.000000Z\",\n\"image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\"\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/user\/booking-summary",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/booking-summary",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/booking-summary"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"booking_id\":\"eaque\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Booking Summary\",\n\"data\": {\n\"id\": 1,\n\"user_id\": 2,\n\"driver_id\": 3,\n\"trip_type\": 1,\n\"driver_name\": \"John User\",\n\"driver_phone\": \"9876545400\",\n\"customer_name\": \"Test User\",\n\"customer_email\": \"animeshmondal832@gmail.com\",\n\"customer_phone\": \"9876545434\",\n\"start_date\": null,\n\"end_date\": null,\n\"date\": \"2025-01-13\",\n\"start_time\": null,\n\"end_time\": null,\n\"pickup_location\": \"Bidhannagar station\",\n\"pickup_latitude\": \"23.5178\",\n\"pickup_longitude\": \"87.3460\",\n\"drop_location\": \"sector 5\",\n\"drop_latitude\": \"22.5735\",\n\"drop_longitude\": \"88.4331\",\n\"car_type\": \"1\",\n\"car_model\": null,\n\"car_image\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\",\n\"base_price\": 20,\n\"rate_per_km\": 10,\n\"round_trip_base_price\": 0,\n\"round_trip_rate_per_km\": 0,\n\"total_amount\": 30,\n\"waiting_time\": null,\n\"waiting_time_charge\": null,\n\"travel_time\": null,\n\"discount\": null,\n\"discount_amount\": null,\n\"commission_percentage\": null,\n\"commission_amount\": null,\n\"distance\": 3000,\n\"total_distance\": null,\n\"trip_time\": null,\n\"otp\": null,\n\"payment_status\": 0,\n\"payment_mode\": null,\n\"status\": 1,\n\"created_at\": \"2025-01-13T06:35:36.000000Z\",\n\"updated_at\": \"2025-01-13T06:35:36.000000Z\",\n\"image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\"\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/user\/get-driver-current-location",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/get-driver-current-location",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/get-driver-current-location"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"booking_id\":\"optio\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Booking Details\",\n\"data\": {\n\"id\": 1,\n\"user_id\": 2,\n\"driver_id\": 3,\n\"trip_type\": 1,\n\"driver_name\": \"John User\",\n\"driver_phone\": \"9876545400\",\n\"customer_name\": \"Test User\",\n\"customer_email\": \"animeshmondal832@gmail.com\",\n\"customer_phone\": \"9876545434\",\n\"start_date\": null,\n\"end_date\": null,\n\"date\": \"2025-01-13\",\n\"start_time\": null,\n\"end_time\": null,\n\"pickup_location\": \"Bidhannagar station\",\n\"pickup_latitude\": \"23.5178\",\n\"pickup_longitude\": \"87.3460\",\n\"drop_location\": \"sector 5\",\n\"drop_latitude\": \"22.5735\",\n\"drop_longitude\": \"88.4331\",\n\"car_type\": \"1\",\n\"car_model\": null,\n\"car_image\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\",\n\"base_price\": 20,\n\"rate_per_km\": 10,\n\"round_trip_base_price\": 0,\n\"round_trip_rate_per_km\": 0,\n\"total_amount\": 30,\n\"waiting_time\": null,\n\"waiting_time_charge\": null,\n\"travel_time\": null,\n\"discount\": null,\n\"discount_amount\": null,\n\"commission_percentage\": null,\n\"commission_amount\": null,\n\"distance\": 3000,\n\"total_distance\": null,\n\"trip_time\": null,\n\"otp\": null,\n\"payment_status\": 0,\n\"payment_mode\": null,\n\"status\": 1,\n\"created_at\": \"2025-01-13T06:35:36.000000Z\",\n\"updated_at\": \"2025-01-13T06:35:36.000000Z\",\n\"image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\"\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/user\/trip-cancel",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/trip-cancel",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/trip-cancel"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"booking_id\":\"ipsam\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Booking Details\",\n\"data\": {\n\"id\": 1,\n\"user_id\": 2,\n\"driver_id\": 3,\n\"trip_type\": 1,\n\"driver_name\": \"John User\",\n\"driver_phone\": \"9876545400\",\n\"customer_name\": \"Test User\",\n\"customer_email\": \"animeshmondal832@gmail.com\",\n\"customer_phone\": \"9876545434\",\n\"start_date\": null,\n\"end_date\": null,\n\"date\": \"2025-01-13\",\n\"start_time\": null,\n\"end_time\": null,\n\"pickup_location\": \"Bidhannagar station\",\n\"pickup_latitude\": \"23.5178\",\n\"pickup_longitude\": \"87.3460\",\n\"drop_location\": \"sector 5\",\n\"drop_latitude\": \"22.5735\",\n\"drop_longitude\": \"88.4331\",\n\"car_type\": \"1\",\n\"car_model\": null,\n\"car_image\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\",\n\"base_price\": 20,\n\"rate_per_km\": 10,\n\"round_trip_base_price\": 0,\n\"round_trip_rate_per_km\": 0,\n\"total_amount\": 30,\n\"waiting_time\": null,\n\"waiting_time_charge\": null,\n\"travel_time\": null,\n\"discount\": null,\n\"discount_amount\": null,\n\"commission_percentage\": null,\n\"commission_amount\": null,\n\"distance\": 3000,\n\"total_distance\": null,\n\"trip_time\": null,\n\"otp\": null,\n\"payment_status\": 0,\n\"payment_mode\": null,\n\"status\": 1,\n\"created_at\": \"2025-01-13T06:35:36.000000Z\",\n\"updated_at\": \"2025-01-13T06:35:36.000000Z\",\n\"image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\"\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/user\/trip-review-submit",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/trip-review-submit",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/trip-review-submit"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"booking_id\":\"quia\",\"rating\":\"01398\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Rating submit successfully\",\n\"data\": {\n\"user_id\": 2,\n\"driver_id\": 3,\n\"rating\": \"5\",\n\"comment\": \"good job\",\n\"date\": \"2025-01-14\",\n\"updated_at\": \"2025-01-14T12:01:47.000000Z\",\n\"created_at\": \"2025-01-14T12:01:47.000000Z\",\n\"id\": 1\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/user\/trip-history",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/trip-history",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/trip-history"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": null,
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Trip History\",\n\"data\": [\n{\n\"id\": 1,\n\"user_id\": 2,\n\"driver_id\": 3,\n\"trip_type\": 1,\n\"driver_name\": \"John User\",\n\"driver_phone\": \"9876545400\",\n\"customer_name\": \"Test User\",\n\"customer_email\": \"animeshmondal832@gmail.com\",\n\"customer_phone\": \"9876545434\",\n\"pickup_location\": \"Bidhannagar station\",\n\"drop_location\": \"sector 5\",\n\"date\": \"2025-01-13\",\n\"status\": 4,\n\"review_count\": 1,\n\"image_path\": null,\n\"current_status\": \"Completed Trip\"\n}\n]\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/user\/get-ongoing-trip",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/get-ongoing-trip",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/get-ongoing-trip"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": null,
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Location update successfully\",\n\"data\": [\n{\n\"id\": 1,\n\"pickup_location\": \"Bidhannagar station\",\n\"pickup_latitude\": \"23.5178\",\n\"pickup_longitude\": \"87.3460\",\n\"distance\": 9.493529796600342e-5\n}\n]\n\"driver_location\":[\n]\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/user\/get-active-drivers",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/get-active-drivers",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/get-active-drivers"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"latitude\":2059485.465,\"longitude\":38471034.06810232}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Get Active Drivers Location\",\n\"data\" : []\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/user\/complete-trip-details",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/complete-trip-details",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/complete-trip-details"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"booking_id\":\"et\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Booking Details\",\n\"data\": {\n\"id\": 1,\n\"user_id\": 2,\n\"driver_id\": 3,\n\"trip_type\": 1,\n\"driver_name\": \"John User\",\n\"driver_phone\": \"9876545400\",\n\"customer_name\": \"Test User\",\n\"customer_email\": \"animeshmondal832@gmail.com\",\n\"customer_phone\": \"9876545434\",\n\"start_date\": null,\n\"end_date\": null,\n\"date\": \"2025-01-13\",\n\"start_time\": null,\n\"end_time\": null,\n\"pickup_location\": \"Bidhannagar station\",\n\"pickup_latitude\": \"23.5178\",\n\"pickup_longitude\": \"87.3460\",\n\"drop_location\": \"sector 5\",\n\"drop_latitude\": \"22.5735\",\n\"drop_longitude\": \"88.4331\",\n\"car_type\": \"1\",\n\"car_model\": null,\n\"car_image\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\",\n\"base_price\": 20,\n\"rate_per_km\": 10,\n\"round_trip_base_price\": 0,\n\"round_trip_rate_per_km\": 0,\n\"total_amount\": 30,\n\"waiting_time\": null,\n\"waiting_time_charge\": null,\n\"travel_time\": null,\n\"discount\": null,\n\"discount_amount\": null,\n\"commission_percentage\": null,\n\"commission_amount\": null,\n\"distance\": 3000,\n\"total_distance\": null,\n\"trip_time\": null,\n\"otp\": null,\n\"payment_status\": 0,\n\"payment_mode\": null,\n\"status\": 1,\n\"created_at\": \"2025-01-13T06:35:36.000000Z\",\n\"updated_at\": \"2025-01-13T06:35:36.000000Z\",\n\"image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\"\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/user\/change-drop-location",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/change-drop-location",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/change-drop-location"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"booking_id\":\"tempore\",\"drop_location\":\"earum\",\"drop_longitude\":\"deleniti\",\"drop_latitude\":\"possimus\",\"distance\":5769376.9120562,\"distance_in_text\":\"distinctio\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Booking Details\",\n\"data\": {\n\"id\": 1,\n\"user_id\": 2,\n\"driver_id\": 3,\n\"trip_type\": 1,\n\"driver_name\": \"John User\",\n\"driver_phone\": \"9876545400\",\n\"customer_name\": \"Test User\",\n\"customer_email\": \"animeshmondal832@gmail.com\",\n\"customer_phone\": \"9876545434\",\n\"start_date\": null,\n\"end_date\": null,\n\"date\": \"2025-01-13\",\n\"start_time\": null,\n\"end_time\": null,\n\"pickup_location\": \"Bidhannagar station\",\n\"pickup_latitude\": \"23.5178\",\n\"pickup_longitude\": \"87.3460\",\n\"drop_location\": \"sector 5\",\n\"drop_latitude\": \"22.5735\",\n\"drop_longitude\": \"88.4331\",\n\"car_type\": \"1\",\n\"car_model\": null,\n\"car_image\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\",\n\"base_price\": 20,\n\"rate_per_km\": 10,\n\"round_trip_base_price\": 0,\n\"round_trip_rate_per_km\": 0,\n\"total_amount\": 30,\n\"waiting_time\": null,\n\"waiting_time_charge\": null,\n\"travel_time\": null,\n\"discount\": null,\n\"discount_amount\": null,\n\"commission_percentage\": null,\n\"commission_amount\": null,\n\"distance\": 3000,\n\"total_distance\": null,\n\"trip_time\": null,\n\"otp\": null,\n\"payment_status\": 0,\n\"payment_mode\": null,\n\"status\": 1,\n\"created_at\": \"2025-01-13T06:35:36.000000Z\",\n\"updated_at\": \"2025-01-13T06:35:36.000000Z\",\n\"image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\"\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/user\/change-round-trip-drop-location",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/change-round-trip-drop-location",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/change-round-trip-drop-location"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"booking_id\":\"qui\",\"drop_location\":\"natus\",\"drop_longitude\":\"deserunt\",\"drop_latitude\":\"itaque\",\"distance\":3291018,\"distance_in_text\":\"pariatur\"}"
+                        },
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Booking Details\",\n\"data\": {\n\"id\": 1,\n\"user_id\": 2,\n\"driver_id\": 3,\n\"trip_type\": 1,\n\"driver_name\": \"John User\",\n\"driver_phone\": \"9876545400\",\n\"customer_name\": \"Test User\",\n\"customer_email\": \"animeshmondal832@gmail.com\",\n\"customer_phone\": \"9876545434\",\n\"start_date\": null,\n\"end_date\": null,\n\"date\": \"2025-01-13\",\n\"start_time\": null,\n\"end_time\": null,\n\"pickup_location\": \"Bidhannagar station\",\n\"pickup_latitude\": \"23.5178\",\n\"pickup_longitude\": \"87.3460\",\n\"drop_location\": \"sector 5\",\n\"drop_latitude\": \"22.5735\",\n\"drop_longitude\": \"88.4331\",\n\"car_type\": \"1\",\n\"car_model\": null,\n\"car_image\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\",\n\"base_price\": 20,\n\"rate_per_km\": 10,\n\"round_trip_base_price\": 0,\n\"round_trip_rate_per_km\": 0,\n\"total_amount\": 30,\n\"waiting_time\": null,\n\"waiting_time_charge\": null,\n\"travel_time\": null,\n\"discount\": null,\n\"discount_amount\": null,\n\"commission_percentage\": null,\n\"commission_amount\": null,\n\"distance\": 3000,\n\"total_distance\": null,\n\"trip_time\": null,\n\"otp\": null,\n\"payment_status\": 0,\n\"payment_mode\": null,\n\"status\": 1,\n\"created_at\": \"2025-01-13T06:35:36.000000Z\",\n\"updated_at\": \"2025-01-13T06:35:36.000000Z\",\n\"image_path\": \"http:\/\/localhost\/quickcab\/storage\/app\/public\/http:\/\/localhost\/quickcab\/storage\/app\/public\/car_model_images\/1736319197-3468.png\"\n}\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/user\/change-ongoing-trip-status",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/user\/change-ongoing-trip-status",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/user\/change-ongoing-trip-status"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": null,
+                        "description": ""
+                    },
+                    "response": [
+                        {
+                            "header": [],
+                            "code": 200,
+                            "body": "{\n\"status\": true,\n\"message\": \"Location update successfully\",\n\"data\": [\n{\n\"id\": 1,\n\"pickup_location\": \"Bidhannagar station\",\n\"pickup_latitude\": \"23.5178\",\n\"pickup_longitude\": \"87.3460\",\n\"distance\": 9.493529796600342e-5\n}\n]\n\"driver_location\":[\n]\n}",
+                            "name": ""
+                        }
+                    ]
+                },
+                {
+                    "name": "POST api\/test-notifications",
+                    "request": {
+                        "url": {
+                            "host": "{{baseUrl}}",
+                            "path": "api\/test-notifications",
+                            "query": [],
+                            "raw": "{{baseUrl}}\/api\/test-notifications"
+                        },
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application\/json"
+                            },
+                            {
+                                "key": "Accept",
+                                "value": "application\/json"
+                            }
+                        ],
+                        "body": null,
+                        "description": "",
+                        "auth": {
+                            "type": "noauth"
+                        }
+                    },
+                    "response": []
+                }
+            ]
+        }
+    ],
+    "auth": {
+        "type": "bearer",
+        "bearer": [
+            {
+                "key": "key",
+                "type": "string"
+            }
+        ]
+    }
+}

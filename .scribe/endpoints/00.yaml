@@ -1,0 +1,357 @@
+name: 'Login Management'
+description: |-
+
+  APIs for managing basic auth functionality
+endpoints:
+  -
+    httpMethods:
+      - POST
+    uri: api/login
+    metadata:
+      groupName: 'Login Management'
+      groupDescription: |-
+
+        APIs for managing basic auth functionality
+      subgroup: ''
+      subgroupDescription: ''
+      title: ''
+      description: ''
+      authenticated: false
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      phone:
+        name: phone
+        description: ''
+        required: true
+        example: '98765654345'
+        type: string
+        enumValues: []
+        exampleWasSpecified: true
+        custom: []
+      password:
+        name: password
+        description: ''
+        required: true
+        example: '123456'
+        type: string
+        enumValues: []
+        exampleWasSpecified: true
+        custom: []
+    cleanBodyParameters:
+      phone: '98765654345'
+      password: '123456'
+    fileParameters: []
+    responses:
+      -
+        status: 200
+        content: |-
+          {
+          "status": true,
+          "token": "2|5vtM5OFlgrwG2yYMak2s5N0n0dslWrjGw0DNYMYGcef37da5",
+          "data": {
+          "id": 1,
+          "first_name": "Super",
+          "last_name": "Admin",
+          "name": "Super Admin",
+          "email": "admin@gmail.com",
+          "email_verified_at": null,
+          "phone": "9876545676",
+          "image": null,
+          "gender": null,
+          "dob": null,
+          "otp": null,
+          "device_token": null,
+          "is_verified": 1,
+          "active": 1,
+          "latitude": null,
+          "longitude": null,
+          "joining_date": null,
+          "created_at": "2024-10-23T05:20:18.000000Z",
+          "updated_at": "2024-10-23T05:20:18.000000Z",
+          "role_name": "SUPER-ADMIN"
+          },
+          "message": "Login successfully"
+          }
+        headers: []
+        description: ''
+        custom: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - POST
+    uri: api/logged-out
+    metadata:
+      groupName: 'Login Management'
+      groupDescription: |-
+
+        APIs for managing basic auth functionality
+      subgroup: ''
+      subgroupDescription: ''
+      title: ''
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        status: 200
+        content: |-
+          {
+          "status": true,
+          "message": "logged out succesfully",
+
+          }
+        headers: []
+        description: ''
+        custom: []
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer 1kv6dcefPV8ZD46b3ahEg5a'
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - POST
+    uri: api/get-profile
+    metadata:
+      groupName: 'Login Management'
+      groupDescription: |-
+
+        APIs for managing basic auth functionality
+      subgroup: ''
+      subgroupDescription: ''
+      title: ''
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        status: 200
+        content: |-
+          {
+          "status": true,
+          "message": "Profile update successfully",
+          "data": {
+          "id": 2,
+          "first_name": "John",
+          "last_name": "Dow",
+          "name": "John Dow",
+          "email": "animeshmondal832@gmail.com",
+          "email_verified_at": null,
+          "phone": "9126101003",
+          "image": "profile_images/1730283411-2958.jpg",
+          "gender": "Male",
+          "dob": "2000-12-10",
+          "otp": null,
+          "device_token": null,
+          "is_verified": 1,
+          "active": 1,
+          "latitude": null,
+          "longitude": null,
+          "joining_date": "2024-10-30",
+          "is_signup_completed": 1,
+          "created_at": "2024-10-30T08:58:40.000000Z",
+          "updated_at": "2024-10-30T10:16:51.000000Z",
+          "role_name": "DRIVER",
+          "image_path": "http://localhost/quickcab-api/storage/app/public/profile_images/1730283411-2958.jpg"
+          }
+          }
+        headers: []
+        description: ''
+        custom: []
+      -
+        status: 401
+        content: |-
+          {
+            "message": "Unauthenticated."
+          }
+        headers: []
+        description: ''
+        custom: []
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer 36645EhPZ1cgaVdvabkDef8'
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - POST
+    uri: api/delete-account
+    metadata:
+      groupName: 'Login Management'
+      groupDescription: |-
+
+        APIs for managing basic auth functionality
+      subgroup: ''
+      subgroupDescription: ''
+      title: ''
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        status: 200
+        content: |-
+          {
+          "status": true,
+          "message": "Account Deleted successfully",
+
+          }
+        headers: []
+        description: ''
+        custom: []
+      -
+        status: 401
+        content: |-
+          {
+            "message": "Unauthenticated."
+          }
+        headers: []
+        description: ''
+        custom: []
+    responseFields: []
+    auth:
+      - headers
+      - Authorization
+      - 'Bearer avkf6Eae156cPV8dZb3h4Dg'
+    controller: null
+    method: null
+    route: null
+    custom: []
+  -
+    httpMethods:
+      - POST
+    uri: api/driver/login
+    metadata:
+      groupName: 'Login Management'
+      groupDescription: |-
+
+        APIs for managing basic auth functionality
+      subgroup: ''
+      subgroupDescription: ''
+      title: ''
+      description: ''
+      authenticated: false
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      phone:
+        name: phone
+        description: ''
+        required: true
+        example: '98765654345'
+        type: string
+        enumValues: []
+        exampleWasSpecified: true
+        custom: []
+      password:
+        name: password
+        description: ''
+        required: true
+        example: '123456'
+        type: string
+        enumValues: []
+        exampleWasSpecified: true
+        custom: []
+    cleanBodyParameters:
+      phone: '98765654345'
+      password: '123456'
+    fileParameters: []
+    responses:
+      -
+        status: 200
+        content: |-
+          {
+          "status": true,
+          "token": "2|5vtM5OFlgrwG2yYMak2s5N0n0dslWrjGw0DNYMYGcef37da5",
+          "data": {
+          "id": 1,
+          "first_name": "Super",
+          "last_name": "Admin",
+          "name": "Super Admin",
+          "email": "admin@gmail.com",
+          "email_verified_at": null,
+          "phone": "9876545676",
+          "image": null,
+          "gender": null,
+          "dob": null,
+          "otp": null,
+          "device_token": null,
+          "is_verified": 1,
+          "active": 1,
+          "latitude": null,
+          "longitude": null,
+          "joining_date": null,
+          "created_at": "2024-10-23T05:20:18.000000Z",
+          "updated_at": "2024-10-23T05:20:18.000000Z",
+          "role_name": "SUPER-ADMIN"
+          },
+          "message": "Login successfully"
+          }
+        headers: []
+        description: ''
+        custom: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+    custom: []
